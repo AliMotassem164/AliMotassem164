@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 42" width="74" height="42" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 42" width="110" height="42" font-family="Segoe UI, Arial, sans-serif">
   <title>CV</title>
-  <rect x="1" y="1" width="72" height="40" rx="10" fill="#0b1c38" stroke="#378bff"/>
-  <path d="M14 12h9l5 5v13H14zM23 12v5h5M18 21h6M18 25h5" stroke="#a8faff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <rect x="1" y="1" width="108" height="40" rx="10" fill="#0b1c38" stroke="#378bff"/>
+  <path d="M13 28l14-14M15 14h12v12" stroke="#a8faff" stroke-width="2" stroke-linecap="round" fill="none"/>
   <text x="37" y="26" fill="white" font-size="15" font-weight="600">CV</text>
 </svg>
