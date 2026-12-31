@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/ali-motassem-0a3217228/"><img src="assets/linkedin.svg" height="36" alt="LinkedIn"></a>
   <a href="mailto:alimotassem2018@gmail.com"><img src="assets/email.svg" height="36" alt="Email Ali"></a>
   <a href="https://ali-motassem-mamdouh.vercel.app/#home"><img src="assets/portfolio.svg" height="36" alt="Portfolio"></a>
-  <a href="./Ali_Motassem_CV.pdf"><img src="assets/cv.svg?v=9095947" height="36" alt="CV"></a>
+  <a href="./Ali_Motassem_CV.pdf"><img src="assets/cv-compact.svg" width="60" height="36" alt="CV"></a>
 </p>
 
 ## About Me
