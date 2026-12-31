@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 134" width="900" height="134" font-family="Segoe UI, Arial, sans-serif">
+  <title>Public repository snapshot</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#050c1c"/><stop offset="1" stop-color="#092458"/></linearGradient>
+    <linearGradient id="ice"><stop stop-color="#488bff"/><stop offset="1" stop-color="#54f4ff"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#71bfff" stroke-opacity=".08" fill="none"/></pattern>
+  </defs>
+  <rect width="900" height="134" rx="20" fill="url(#bg)"/>
+  <rect width="900" height="134" rx="20" fill="url(#grid)"/>
+  <g text-anchor="middle"><text x="150" y="65" font-size="54" fill="#77edff" font-weight="700">9</text>
+    <text x="150" y="107" fill="white" font-size="28">Public repos</text></g>
+  <g text-anchor="middle"><text x="450" y="65" font-size="54" fill="#77edff" font-weight="700">6</text>
+    <text x="450" y="107" fill="white" font-size="28">Non-forks</text></g>
+  <g text-anchor="middle"><text x="750" y="65" font-size="54" fill="#77edff" font-weight="700">3</text>
+    <text x="750" y="107" fill="white" font-size="28">Forks</text></g>
+  <path d="M300 26v82M600 26v82" stroke="#366399"/>
+</svg>
