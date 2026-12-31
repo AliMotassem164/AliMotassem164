@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Segoe UI, Arial, sans-serif">
+  <title>Illustration of a minimax decision tree</title>
+  <defs>
+    <linearGradient id="ice"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <radialGradient id="sky" cx=".76" cy=".52" r=".48"><stop stop-color="#113775"/><stop offset=".55" stop-color="#0d1935"/><stop offset="1" stop-color="#080d18"/></radialGradient>
+    <radialGradient id="orb" cx=".34" cy=".32" r=".7"><stop stop-color="#135ac5"/><stop offset=".6" stop-color="#101e56"/><stop offset=".9" stop-color="#18174c"/><stop offset="1" stop-color="#6539c6"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#94a3b8" opacity=".22"/></pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <rect width="640" height="360" fill="url(#dots)"/>
+  <text x="320" y="54" text-anchor="middle" font-size="22" letter-spacing="5" fill="#9dbdf8">MINIMAX SEARCH</text>
+  <path d="M320.0 101L160.0 170" stroke="#60edff" stroke-width="3"/>
+  <path d="M320.0 101L480.0 170" stroke="#657ead" stroke-width="3"/>
+  <path d="M160.0 170L80.0 239" stroke="#60edff" stroke-width="3"/>
+  <path d="M160.0 170L240.0 239" stroke="#657ead" stroke-width="3"/>
+  <path d="M480.0 170L400.0 239" stroke="#657ead" stroke-width="3"/>
+  <path d="M480.0 170L560.0 239" stroke="#657ead" stroke-width="3"/>
+  <path d="M80.0 239L40.0 308" stroke="#60edff" stroke-width="3"/>
+  <path d="M80.0 239L120.0 308" stroke="#657ead" stroke-width="3"/>
+  <path d="M240.0 239L200.0 308" stroke="#657ead" stroke-width="3"/>
+  <path d="M240.0 239L280.0 308" stroke="#657ead" stroke-width="3"/>
+  <path d="M400.0 239L360.0 308" stroke="#657ead" stroke-width="3"/>
+  <path d="M400.0 239L440.0 308" stroke="#657ead" stroke-width="3"/>
+  <path d="M560.0 239L520.0 308" stroke="#657ead" stroke-width="3"/>
+  <path d="M560.0 239L600.0 308" stroke="#657ead" stroke-width="3"/>
+  <circle cx="320.0" cy="101" r="14" fill="#0d1525" stroke="#22d3ee" stroke-width="4"/>
+  <circle cx="160.0" cy="170" r="14" fill="#0d1525" stroke="#22d3ee" stroke-width="4"/>
+  <circle cx="480.0" cy="170" r="14" fill="#0d1525" stroke="#8b5cf6" stroke-width="4"/>
+  <circle cx="80.0" cy="239" r="14" fill="#0d1525" stroke="#22d3ee" stroke-width="4"/>
+  <circle cx="240.0" cy="239" r="14" fill="#0d1525" stroke="#3b82f6" stroke-width="4"/>
+  <circle cx="400.0" cy="239" r="14" fill="#0d1525" stroke="#3b82f6" stroke-width="4"/>
+  <circle cx="560.0" cy="239" r="14" fill="#0d1525" stroke="#3b82f6" stroke-width="4"/>
+  <circle cx="40.0" cy="308" r="14" fill="#0d1525" stroke="#22d3ee" stroke-width="4"/>
+  <circle cx="120.0" cy="308" r="14" fill="#0d1525" stroke="#8b5cf6" stroke-width="4"/>
+  <circle cx="200.0" cy="308" r="14" fill="#0d1525" stroke="#8b5cf6" stroke-width="4"/>
+  <circle cx="280.0" cy="308" r="14" fill="#0d1525" stroke="#8b5cf6" stroke-width="4"/>
+  <circle cx="360.0" cy="308" r="14" fill="#0d1525" stroke="#8b5cf6" stroke-width="4"/>
+  <circle cx="440.0" cy="308" r="14" fill="#0d1525" stroke="#8b5cf6" stroke-width="4"/>
+  <circle cx="520.0" cy="308" r="14" fill="#0d1525" stroke="#8b5cf6" stroke-width="4"/>
+  <circle cx="600.0" cy="308" r="14" fill="#0d1525" stroke="#8b5cf6" stroke-width="4"/>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" font-family="Segoe UI, Arial, sans-serif">
+  <title>Ali Motassem - AI Engineer | Data Scientist</title>
+  <defs>
+    <linearGradient id="ice"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <radialGradient id="sky" cx=".76" cy=".52" r=".48"><stop stop-color="#113775"/><stop offset=".55" stop-color="#0d1935"/><stop offset="1" stop-color="#080d18"/></radialGradient>
+    <radialGradient id="orb" cx=".34" cy=".32" r=".7"><stop stop-color="#135ac5"/><stop offset=".6" stop-color="#101e56"/><stop offset=".9" stop-color="#18174c"/><stop offset="1" stop-color="#6539c6"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#94a3b8" opacity=".22"/></pattern>
+  </defs>
+  <rect width="1120" height="360" rx="24" fill="url(#sky)"/>
+  <rect width="1120" height="360" rx="24" fill="url(#dots)"/>
+  <g transform="translate(858 180)">
+    <circle r="149" fill="none" stroke="#3b82f6" stroke-opacity=".38" stroke-dasharray="2 7" stroke-width="3"/>
+    <circle r="121" fill="url(#orb)" stroke="url(#ice)" stroke-width="2"/>
+    <ellipse rx="120" ry="28" transform="rotate(0.0)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="31" transform="rotate(11.25)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="34" transform="rotate(22.5)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="37" transform="rotate(33.75)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="40" transform="rotate(45.0)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="43" transform="rotate(56.25)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="46" transform="rotate(67.5)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="49" transform="rotate(78.75)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="52" transform="rotate(90.0)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="55" transform="rotate(101.25)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="58" transform="rotate(112.5)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="61" transform="rotate(123.75)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="64" transform="rotate(135.0)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="67" transform="rotate(146.25)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="70" transform="rotate(157.5)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <ellipse rx="120" ry="73" transform="rotate(168.75)" stroke="url(#ice)" stroke-width="1.25" fill="none" opacity=".68"/>
+    <g transform="rotate(-24)">
+      <ellipse rx="221" ry="73" stroke="url(#ice)" stroke-width="1.5" opacity=".7" fill="none"/>
+      <g transform="translate(-221 0)">
+        <circle r="15" fill="#22d3ee" opacity=".18"/><circle r="6" fill="#bffaff"/>
+      </g>
+    </g>
+    <g transform="rotate(21)">
+      <ellipse rx="221" ry="73" stroke="url(#ice)" stroke-width="1.5" opacity=".7" fill="none"/>
+      <g transform="translate(-221 0)">
+        <circle r="15" fill="#22d3ee" opacity=".18"/><circle r="6" fill="#bffaff"/>
+      </g>
+    </g>
+    <circle cx="29" cy="0" r="2" fill="#b0faff"/>
+    <circle cx="-30" cy="27" r="3" fill="#b0faff"/>
+    <circle cx="4" cy="-49" r="4" fill="#b0faff"/>
+    <circle cx="35" cy="45" r="2" fill="#b0faff"/>
+    <circle cx="-63" cy="-11" r="3" fill="#b0faff"/>
+    <circle cx="59" cy="-38" r="4" fill="#b0faff"/>
+    <circle cx="-20" cy="73" r="2" fill="#b0faff"/>
+    <circle cx="-37" cy="-72" r="3" fill="#b0faff"/>
+    <circle cx="81" cy="29" r="4" fill="#b0faff"/>
+    <circle cx="-84" cy="35" r="2" fill="#b0faff"/>
+    <circle cx="40" cy="-86" r="3" fill="#b0faff"/>
+    <circle cx="30" cy="95" r="4" fill="#b0faff"/>
+    <circle cx="-89" cy="-52" r="2" fill="#b0faff"/>
+    <circle cx="105" cy="-23" r="3" fill="#b0faff"/>
+    <circle cx="-64" cy="91" r="4" fill="#b0faff"/>
+    <circle cx="-15" cy="-114" r="2" fill="#b0faff"/>
+    <circle cx="90" cy="76" r="3" fill="#b0faff"/>
+    <circle r="24" fill="#22d3ee" opacity=".24"></circle>
+    <circle r="10" fill="#e3fcff"/>
+  </g>
+  <path d="M56 85h42" stroke="#22d3ee" stroke-width="5"/>
+  <text x="116" y="93" fill="#94c9fa" font-size="24" letter-spacing="5" font-weight="600">CAIRO, EGYPT</text>
+  <text x="50" y="188" fill="#f8fafc" font-size="77" font-weight="bold" letter-spacing="-2">ALI MOTASSEM</text>
+  <text x="54" y="254" fill="#74e6fa" font-size="39" font-weight="600">AI Engineer | Data Scientist</text>
+  <rect x="56" y="295" width="192" height="4" rx="2" fill="url(#ice)"/>
+</svg>

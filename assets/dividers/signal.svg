@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="22" viewBox="0 0 960 22" font-family="Segoe UI, Arial, sans-serif">
+  <title>Section divider</title>
+  <defs>
+    <linearGradient id="ice" gradientUnits="userSpaceOnUse" x2="960"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  </defs>
+  <path d="M0 11H960" stroke="url(#ice)" opacity=".38" stroke-width="2"/>
+  <path d="M0 11H960" stroke="url(#ice)" stroke-width="4" stroke-dasharray="80 880" stroke-dashoffset="-440">
+    <animate attributeName="stroke-dashoffset" values="80;-960" dur="10s" repeatCount="indefinite"/>
+  </path>
+</svg>

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" font-family="Segoe UI, Arial, sans-serif">
   <title>model</title>
-  <path d="M4 5l16 7-16 7V5M2 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0M2 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0M18 12a2 2 0 1 0 4 0a2 2 0 1 0-4 0" stroke="#329afa" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
+  <rect width="36" height="36" rx="10" fill="#0d1525"/>
+  <g transform="translate(6 6)"><path d="M4 5l16 7-16 7V5M2 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0M2 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0M18 12a2 2 0 1 0 4 0a2 2 0 1 0-4 0" stroke="#22d3ee" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/></g>
 </svg>
